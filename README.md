@@ -1,6 +1,6 @@
-# 👋 Hi, I’m Farhan
+# 👋 Hi, I’m Muhammad Farhan Shaukat
 
-<h3 align="center">Mid Senior React Native & Full Stack Developer</h3><p align="center">
+<h3 align="center">Mid Senior React Native Mobile App Developer</h3><p align="center">
   <a href="https://farhanstacks.vercel.app">
     <img src="https://img.shields.io/badge/🌐%20PORTFOLIO-farhanstacks.vercel.app-0d8bd9?style=for-the-badge&labelColor=555555" alt="Portfolio" />
   </a>
